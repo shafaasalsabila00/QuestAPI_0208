@@ -46,4 +46,7 @@ fun HostNavigasi(
     }
 }
 
-
+@Composable
+fun DetailsiswaScreen(navigateToEditItem: () -> Unit, navigateBack: () -> Unit) {
+    TODO("Not yet implemented")
+}
